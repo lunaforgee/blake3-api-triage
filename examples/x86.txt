@@ -1,0 +1,4 @@
+401000: b8 1c 5a 23 cc   mov eax,0xcc235a1c
+401005: 81 f8 6b 73 f9 09   cmpl $0x09f9736b,%eax
+cmp ecx, 5B85F5BEh
+mov edx, [eax+0xcc235a1c]

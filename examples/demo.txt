@@ -1,0 +1,4 @@
+.word 0xCC235A1C
+.word 09F9736Bh
+cmp w0, #0x5B85F5BE
+.word 0x12345678
